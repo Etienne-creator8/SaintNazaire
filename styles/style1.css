@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding : 0;
+  }
+
+body {
+    font-family: 'Red Hat Text', sans-serif;
+    background-color: white;
+}
+
+p,a {
+    font-size : 1.25em;
+    color : black;
+}
+
+a {
+    text-decoration : none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+header, footer{
+    background-color:darkred;
+    padding-top:1.5%;
+    padding-bottom:1.5%;
+}
+
+header{
+    position: sticky;
+    top:0;
+    z-index : 3 ;
+}
+
+footer{
+    margin-top:2.5%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+footer p{
+    text-align : center;
+    color : white;
+    font-size : 1.75em;
+}
+
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 30px;
+}
+
+nav div a{
+    color : white;
+    font-size : 2.15em ;
+    padding-right : 50px;
+}
+
+nav a img{
+    height : 4.5em;
+    width : auto;
+}
+
+.introduction{
+    margin-bottom:2.5%;
+}
+
+.introduction h1 {
+    text-align: center;
+    color : white;
+    background-color: red;
+    font-size : 4em ;
+    margin-left:30%;
+    margin-right:30%;
+    margin-top : 5%;
+    margin-bottom : 5%;
+}
+
+.introduction div{
+    position: relative;
+}
+
+.introduction div img{
+    z-index : 1 ;
+    width:100%;
+    height : auto;
+    filter : blur(0.25em);
+}
+
+.introduction div p{
+    position : absolute;
+    top : 40%;
+    z-index : 2 ;
+    color:white;
+    text-shadow: black 1px 0 10px;
+    text-align : center;
+    font-size : 3em;
+    margin-right : 10% ;
+    margin-left : 10% ;
+}
+
+.activite {
+    padding-top:5%;
+    padding-bottom:5%;
+    display : flex;
+    flex-direction : row;
+    align-items: space-between;
+    width : 75%;
+    margin: auto;
+    gap : 5%;
+}
+
+.activite  img {
+    height : 22.5em;
+    width : auto;
+}
+
+.activite div{
+    display : flex;
+    flex-direction : column ;
+    justify-content: space-around;
+}
+
+.activite div h2 {
+    font-size : 3em;
+    font-weight:bold;
+    text-align: center;
+}
+
+.activite div p {
+    font-size : 2em;
+    text-align: center;
+}
+
+.activite div a {
+    font-size : 2.1em;
+    text-align: center;
+    width:fit-content;
+    padding: 0.25em;
+    margin-left:auto;
+    margin-right:auto;
+    border-radius : 0.5em;
+    border-style : solid;
+    border-color : black;
+    border-width: 0.125em ;
+}
